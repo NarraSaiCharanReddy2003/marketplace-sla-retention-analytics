@@ -1,0 +1,19 @@
+# Python & virtual environments
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets & local environment variables (never commit API keys)
+.env
+.env.*
+
+# Large raw/processed datasets & local databases
+data/raw/*.csv
+data/processed/*.csv
+data/processed/*.duckdb
+data/processed/*.duckdb.wal
+
+# Graphify runtime state (keep outputs/ tracked)
+graphify-out/
